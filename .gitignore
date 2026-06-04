@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Local SDK location — MUST NOT be committed (absolute machine path)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+
+# Keystores / signing
+*.jks
+*.keystore
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# OS
+.DS_Store
